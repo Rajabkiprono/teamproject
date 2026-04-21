@@ -1,0 +1,176 @@
+2026-04-20 20:28:50 - Phone: 254115285771, Amount: 1500.00, Response: {
+                    "requestId":"4574-403f-871d-5f820d6523bd7994",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Invalid CallBackURL"
+                }
+            
+2026-04-20 20:29:22 - Phone: 254115285771, Amount: 1500.00, Response: {
+                    "requestId":"4574-403f-871d-5f820d6523bd8006",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Invalid CallBackURL"
+                }
+            
+2026-04-20 20:37:21 - Phone: 254115285771, Amount: 1500.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d4092",
+            "CheckoutRequestID":"ws_CO_20042026213721274115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:37:58 - Phone: 254115285771, Amount: 1500.00, Response: {
+            "MerchantRequestID":"2769-48f6-bb09-3e33d23ac635107",
+            "CheckoutRequestID":"ws_CO_20042026213757933115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:38:11 - Phone: 254115285771, Amount: 1500.00, Response: {
+            "MerchantRequestID":"4574-403f-871d-5f820d6523bd8102",
+            "CheckoutRequestID":"ws_CO_20042026213811590115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:41:51 - Phone: 254115285771, Amount: 1500.00, Response: {
+            "MerchantRequestID":"4574-403f-871d-5f820d6523bd8140",
+            "CheckoutRequestID":"ws_CO_20042026214151936115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:42:25 - Phone: 254115285771, Amount: 2500.00, Response: {
+            "MerchantRequestID":"dae6-4339-bc45-d6204ac834dd9049",
+            "CheckoutRequestID":"ws_CO_20042026214225659115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:42:36 - Phone: 254115285771, Amount: 2500.00, Response: {
+            "MerchantRequestID":"2614-4f7f-aa9d-dc4e1de7e8725384",
+            "CheckoutRequestID":"ws_CO_20042026214236316115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:42:49 - Phone: 254115285771, Amount: 2500.00, Response: {
+            "MerchantRequestID":"079e-495f-987f-069ba96c591b4136",
+            "CheckoutRequestID":"ws_CO_20042026214249734115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:43:01 - Phone: 254115285771, Amount: 2500.00, Response: <html style="height:100%"><head><META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW"><meta name="format-detection" content="telephone=no"><meta name="viewport" content="initial-scale=1.0"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"></head><body style="margin:0px;height:100%"><iframe id="main-iframe" src="/_Incapsula_Resource?CWUDNSAI=23&xinfo=48-43362801-0%200NNN%20RT%281776710581166%2079%29%20q%280%20-1%20-1%20-1%29%20r%280%20-1%29%20B15%2811%2c6926146%2c0%29%20U6&incident_id=922000330341232096-228102191277803632&edet=15&cinfo=0b000000&rpinfo=0&cip=102.203.84.130&mth=POST" frameborder=0 width="100%" height="100%" marginheight="0px" marginwidth="0px">Request unsuccessful. Incapsula incident ID: 922000330341232096-228102191277803632</iframe></body></html>
+2026-04-20 20:44:32 - Phone: 254794835221, Amount: 2500.00, Response: {
+            "MerchantRequestID":"4574-403f-871d-5f820d6523bd8172",
+            "CheckoutRequestID":"ws_CO_20042026214431920794835221",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 20:45:21 - Phone: 254794835221, Amount: 2500.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d4169",
+            "CheckoutRequestID":"ws_CO_20042026214521442794835221",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 23:31:23 - Phone: 254115285771, Amount: 2000.00, Response: {
+            "MerchantRequestID":"dae6-4339-bc45-d6204ac834dd12506",
+            "CheckoutRequestID":"ws_CO_21042026003123248115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-20 23:31:45 - Phone: 254115285771, Amount: 2000.00, Response: {
+            "MerchantRequestID":"dae6-4339-bc45-d6204ac834dd12511",
+            "CheckoutRequestID":"ws_CO_21042026003145508115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-21 07:46:14 - Phone: 254721115183, Amount: 1500.00, Response: {
+            "MerchantRequestID":"dae6-4339-bc45-d6204ac834dd26061",
+            "CheckoutRequestID":"ws_CO_21042026084613477721115183",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-21 07:48:23 - Phone: 254721115183, Amount: 1500.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d18817",
+            "CheckoutRequestID":"ws_CO_21042026084824365721115183",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-21 07:54:12 - Phone: 254725130227, Amount: 8500.00, Response: 
+                {
+					"responseId":"dae6-4339-bc45-d6204ac834dd26351",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Threat Detected"
+                }
+            
+2026-04-21 07:54:42 - Phone: 254725130227, Amount: 8500.00, Response: 
+                {
+					"responseId":"dae6-4339-bc45-d6204ac834dd26366",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Threat Detected"
+                }
+            
+2026-04-21 07:55:41 - Phone: 254721115183, Amount: 8500.00, Response: 
+                {
+					"responseId":"dae6-4339-bc45-d6204ac834dd26407",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Threat Detected"
+                }
+            
+2026-04-21 07:56:05 - Phone: 254721115183, Amount: 8500.00, Response: 
+                {
+					"responseId":"8d43-4df1-bfe9-ab6288a4de4d19134",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Threat Detected"
+                }
+            
+2026-04-21 07:56:16 - Phone: 254721115183, Amount: 8500.00, Response: 
+                {
+					"responseId":"8d43-4df1-bfe9-ab6288a4de4d19137",
+                    "errorCode": "400.002.02",
+                    "errorMessage": "Bad Request - Threat Detected"
+                }
+            
+2026-04-21 07:57:14 - Phone: 254721115183, Amount: 2000.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d19156",
+            "CheckoutRequestID":"ws_CO_21042026085715306721115183",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-21 07:57:39 - Phone: 254725130227, Amount: 2000.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d19166",
+            "CheckoutRequestID":"ws_CO_21042026085739844725130227",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+2026-04-21 09:49:10 - Phone: 254115285771, Amount: 2000.00, Response: {
+            "MerchantRequestID":"8d43-4df1-bfe9-ab6288a4de4d24037",
+            "CheckoutRequestID":"ws_CO_21042026104910946115285771",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
